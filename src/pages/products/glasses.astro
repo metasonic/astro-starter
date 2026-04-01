@@ -1,0 +1,42 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import { Product } from "@lloydjatkinson/astro-snipcart/astro";
+---
+
+<Layout title="Laser Engraved Glasses">
+  <main>
+    <h1>Laser Engraved Glasses</h1>
+    <p>A set of high-quality glasses, custom-engraved with a laser.</p>
+    <Product
+      data-item-id="glasses"
+      data-item-price="29.99"
+      data-item-url="/products/glasses"
+      data-item-description="A set of high-quality glasses, custom-engraved with a laser."
+      data-item-name="Laser Engraved Glasses"
+    >
+      <button>Add to cart</button>
+    </Product>
+  </main>
+</Layout>
+
+<style>
+  main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  img {
+    margin-bottom: 1rem;
+  }
+
+  button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+</style>

@@ -40,6 +40,7 @@
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.6.0",
+    "@lloydjatkinson/astro-snipcart": "^0.3.0",
     "astro": "^5.14.1",
     "astro-robots-txt": "^1.0.0",
     "astro-seo": "^0.8.4",
