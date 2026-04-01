@@ -11,6 +11,9 @@ importers:
       '@astrojs/sitemap':
         specifier: ^3.6.0
         version: 3.6.0
+      '@lloydjatkinson/astro-snipcart':
+        specifier: ^0.3.0
+        version: 0.3.0(astro@5.14.1(@types/node@24.5.2)(rollup@4.52.2)(typescript@5.9.2)(yaml@2.8.1))
       astro:
         specifier: ^5.14.1
         version: 5.14.1(@types/node@24.5.2)(rollup@4.52.2)(typescript@5.9.2)(yaml@2.8.1)
@@ -507,6 +510,11 @@ packages:
 
   '@jridgewell/sourcemap-codec@1.5.5':
     resolution: {integrity: sha512-cYQ9310grqxueWbl+WuIUIaiUaDcj7WOq5fVhEljNVgRfOUhY9fy2zTvfoqWsnebh8Sl70VScFbICvJnLKB0Og==}
+
+  '@lloydjatkinson/astro-snipcart@0.3.0':
+    resolution: {integrity: sha512-kKPDHWvrgCYh8imKsi+LX+w88FvRq7g6lG6hqzAkf4Dlzr0xwCaJJLHlVcCIQcoJTYPiRJpT3cne99iNjsya8w==}
+    peerDependencies:
+      astro: ^1.0.0-beta.0
 
   '@nodelib/fs.scandir@2.1.5':
     resolution: {integrity: sha512-vq24Bq3ym5HEQm2NKCr3yXDwjc7vTsEThRDnkp2DK9p1uqLR+DHurm/NOTo0KG7HYHU7eppKZj3MyqYuMBf62g==}
@@ -3358,6 +3366,10 @@ snapshots:
       wrap-ansi-cjs: wrap-ansi@7.0.0
 
   '@jridgewell/sourcemap-codec@1.5.5': {}
+
+  '@lloydjatkinson/astro-snipcart@0.3.0(astro@5.14.1(@types/node@24.5.2)(rollup@4.52.2)(typescript@5.9.2)(yaml@2.8.1))':
+    dependencies:
+      astro: 5.14.1(@types/node@24.5.2)(rollup@4.52.2)(typescript@5.9.2)(yaml@2.8.1)
 
   '@nodelib/fs.scandir@2.1.5':
     dependencies:

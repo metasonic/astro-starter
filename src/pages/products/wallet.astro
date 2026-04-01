@@ -1,0 +1,42 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import { Product } from "@lloydjatkinson/astro-snipcart/astro";
+---
+
+<Layout title="Laser Engraved Wallet">
+  <main>
+    <h1>Laser Engraved Wallet</h1>
+    <p>A high-quality leather wallet, custom-engraved with a laser.</p>
+    <Product
+      data-item-id="wallet"
+      data-item-price="49.99"
+      data-item-url="/products/wallet"
+      data-item-description="A high-quality leather wallet, custom-engraved with a laser."
+      data-item-name="Laser Engraved Wallet"
+    >
+      <button>Add to cart</button>
+    </Product>
+  </main>
+</Layout>
+
+<style>
+  main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  img {
+    margin-bottom: 1rem;
+  }
+
+  button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+</style>
